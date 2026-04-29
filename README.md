@@ -92,5 +92,5 @@ model = joblib.load("fraud_detection_pipeline.pkl")   # Load in Streamlit
 - Model achieves good precision and recall on test set
 
 ## 8. Screenshots / Demos  
-![https://github.com/l2Aquel/Employee_Salary_Prediction_ML/blob/main/streamlit_preview_1.png](streamlit_preview_1.png)
-![https://github.com/l2Aquel/Employee_Salary_Prediction_ML/blob/main/streamlit_preview_2.png](streamlit_preview_2.png)
+![https://github.com/l2Aquel/Fraud_Detection_Prediction/blob/main/streamlit_preview_1.png](streamlit_preview_1.png)
+![https://github.com/l2Aquel/Fraud_Detection_Prediction/blob/main/streamlit_preview_2.png](streamlit_preview_2.png)
